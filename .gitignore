@@ -37,3 +37,9 @@ lerna-debug.log*
 # OS
 Thumbs.db
 
+# Database
+*.sqlite
+*.sqlite3
+database.sqlite
+backend/database.sqlite
+
